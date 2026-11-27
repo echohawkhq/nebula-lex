@@ -1,2 +1,5 @@
 # nebula-lex
-Lightweight Nix utilities and helpers (nebula-lex)
+
+Lightweight `Nix` utilities maintained by @echohawkhq.
+
+- Focus: Cloud-native plumbing, container slimming, and health checks.
